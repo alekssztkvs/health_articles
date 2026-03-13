@@ -1,0 +1,44 @@
+{
+  "news": [
+    {
+      "title": "New Programming Language Released",
+      "description": "A new systems programming language has been released focusing on safety and performance.",
+      "category": "Technology",
+      "tags": [
+        "programming",
+        "systems",
+        "performance"
+      ]
+    },
+    {
+      "title": "Local Football Team Wins Championship",
+      "description": "The local football team won the national championship after a dramatic final match.",
+      "category": "Sports",
+      "tags": [
+        "football",
+        "championship",
+        "final"
+      ]
+    },
+    {
+      "title": "Scientists Discover New Exoplanet",
+      "description": "Astronomers discovered a new Earth-like planet that may have conditions suitable for life.",
+      "category": "Science",
+      "tags": [
+        "space",
+        "astronomy",
+        "exoplanet"
+      ]
+    },
+    {
+      "title": "New AI Tool Helps Developers Write Code",
+      "description": "A new artificial intelligence tool helps programmers write and debug code faster.",
+      "category": "Technology",
+      "tags": [
+        "AI",
+        "software",
+        "development"
+      ]
+    }
+  ]
+}
